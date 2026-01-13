@@ -1,7 +1,7 @@
 #ifndef SIMPLE_POKER_CFR_ACTION_H
 #define SIMPLE_POKER_CFR_ACTION_H
 
-
+#include <cstdint>
 #include <string>
 #include <vector>
 
